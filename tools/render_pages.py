@@ -35,6 +35,7 @@ def g2j(gy, gm, gd):
 
 JY, JM, JD = g2j(2026, 12, 13)
 FA_DIGITS = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")
+EN_NOTE = "اعداد رمز را باید انگلیسی بنویسید؛ یعنی مثل <b dir=\"ltr\">1405</b>، نه با اعداد فارسی."
 JALALI = f"{JY}/{JM:02d}/{JD:02d}".translate(FA_DIGITS)
 
 # ── امضای رسمی و مهر ───────────────────────────────────────────────────────
@@ -534,7 +535,7 @@ def students_page(c):
   </header>
 
   <div class="tip">📌 روی هر نام کاربری یا رمز بزنید تا کپی شود. رمز عبور این کلاس است و پس از اولین ورود باید تغییر کند. حساب معلم در این سند نیست.</div>
-  <div class="warnbox" role="note">🔐 <b>برای امنیت بیشتر:</b> هر دانش‌آموز پس از ورود، از قسمت <b>تنظیمات</b> رمز عبور خود را تغییر دهد. روی «کارت من» بزنید تا فقط اطلاعات همان دانش‌آموز جدا نمایش داده شود.</div>
+  <div class="warnbox" role="note">🔐 <b>برای امنیت بیشتر:</b> هر دانش‌آموز پس از ورود، از قسمت <b>تنظیمات</b> رمز عبور خود را تغییر دهد. اعداد رمز را باید انگلیسی بنویسید؛ یعنی مثل <b dir="ltr">1405</b>، نه با اعداد فارسی. روی «کارت من» بزنید تا فقط اطلاعات همان دانش‌آموز جدا نمایش داده شود.</div>
 
   <div class="tools">
     <div class="search"><span class="ic">⌕</span>
@@ -570,7 +571,7 @@ def student_card_page(c, s):
       <span class="chip"><span class="dot"></span> فقط برای همین دانش‌آموز</span>
     </div>
   </header>
-  <div class="warnbox" role="note">🔐 <b>برای امنیت بیشتر:</b> پس از ورود، از قسمت <b>تنظیمات</b> رمز عبور خود را تغییر دهید. این کارت را به دیگران ندهید.</div>
+  <div class="warnbox" role="note">🔐 <b>برای امنیت بیشتر:</b> پس از ورود، از قسمت <b>تنظیمات</b> رمز عبور خود را تغییر دهید. اعداد رمز را باید انگلیسی بنویسید؛ یعنی مثل <b dir="ltr">1405</b>، نه با اعداد فارسی. این کارت را به دیگران ندهید.</div>
   <section class="panel only-me">
     <div class="panel-h"><h2>نام کاربری و رمز شما</h2><span class="tag">ONLY YOU</span></div>
     <div class="bigcred">
@@ -598,7 +599,6 @@ def index_page(classes):
         <div class="clinks">
           <a class="lnk s" href="{esc(c['studentsFile'])}">🎒 نام کاربری و رمز دانش‌آموزان و اولیا</a>
         </div>
-        <p style="margin-top:8px;font-size:11px;color:var(--dim)">اعتبارنامهٔ معلم در این سایت منتشر نشده است.</p>
       </article>""")
 
     extra = """
@@ -634,15 +634,13 @@ def index_page(classes):
   <header class="hero">
     <div class="kicker">VIYAD · OFFICIAL CREDENTIAL REGISTRY</div>
     <h1>اعتبارنامهٔ <em>دانش‌آموزان و اولیا</em></h1>
-    <p class="sub">در این سایت فقط نام کاربری و رمز دانش‌آموزان و اولیاست. نام کاربری و رمز معلم‌ها در این سایت نیست. برای هر دانش‌آموز یک کارت جدا هم هست. نام معلم هر کلاس روی کارت نوشته شده تا سریع پیدا شود.</p>
     <div class="stats">
       <div class="stat"><b>{len(classes)}</b><span>کلاس</span></div>
       <div class="stat"><b>{total}</b><span>دانش‌آموز</span></div>
       <div class="stat"><b>{total}</b><span>کارت دانش‌آموز</span></div>
     </div>
   </header>
-  <div class="tip warn">🔐 در این سایت فقط نام کاربری و رمز دانش‌آموزان و اولیاست؛ نام کاربری و رمز معلم‌ها منتشر نشده است. نام کاربری و رمز هر کلاس بر اساس نام همان کلاس ساخته شده است.</div>
-  <div class="warnbox" role="note">🔐 <b>برای امنیت بیشتر:</b> هر دانش‌آموز پس از اولین ورود، از قسمت <b>تنظیمات</b> رمز عبور خود را تغییر دهد.</div>
+  <div class="warnbox" role="note">🔐 <b>برای امنیت بیشتر:</b> هر دانش‌آموز پس از اولین ورود، از قسمت <b>تنظیمات</b> رمز عبور خود را تغییر دهد. اعداد رمز را باید انگلیسی بنویسید؛ یعنی مثل <b dir="ltr">1405</b>، نه با اعداد فارسی.</div>
   <div class="tools">
     <div class="search"><span class="ic">⌕</span>
       <input id="q" type="search" placeholder="جست‌وجو: نام معلم، نام کلاس یا کد کلاس… (مثلاً شجاعت یا پاک‌نژاد)" autocomplete="off"></div>
