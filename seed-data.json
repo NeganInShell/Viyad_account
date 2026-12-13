@@ -1,1309 +1,939 @@
 {
-  "password": "123456",
-  "generatedFrom": "/home/negan/Downloads/school-credentials/send_teacher",
   "classes": [
     {
       "code": "01",
-      "folder": "01-paknejad-بهاره پاک‌نژاد",
       "classTitle": "شجاعت",
       "teacherName": "بهاره پاک‌نژاد",
-      "studentNames": [
-        "آراد فکوری",
-        "آریا فیروز مختار",
-        "آوش ابراهیمی",
-        "امیرحسین مولایی",
-        "امیررضا پوست شور",
-        "امیرعلی رضایی مجد",
-        "بنیامین ملائی نعمتی",
-        "حسام ملاغلام",
-        "رادمان صفایی نیا",
-        "سامان رجایی خواه",
-        "سیدمحمدطاهارشید ال اسلامی",
-        "عرشیا محمدی",
-        "عرفان قره داغی",
-        "علی غلامحسینی",
-        "مجید وفائی",
-        "محمدحسین مهره ساز",
-        "محمدرضا اکبری",
-        "محمدطاها مرادی",
-        "محمدطاها مشائی",
-        "محمدقاسم زاده زاده مومن",
-        "محمدنیکان سلطانی",
-        "مهراد حسینی",
-        "مهراد رجبی",
-        "هامون یعقوبی"
-      ],
+      "classSlug": "shojaat",
+      "classFilePrefix": "01-shojaat",
       "students": [
         {
           "name": "آراد فکوری",
-          "username": "shojaat.arad.fakouri",
-          "password": "shojaat1405S",
-          "file": "01-shojaat.arad.fakouri.html"
+          "username": "arad.fakouri",
+          "password": "123456"
         },
         {
           "name": "آریا فیروز مختار",
-          "username": "shojaat.aria.firouz.mokhtar",
-          "password": "shojaat1405S",
-          "file": "01-shojaat.aria.firouz.mokhtar.html"
+          "username": "aria.firouz.mokhtar",
+          "password": "123456"
         },
         {
           "name": "آوش ابراهیمی",
-          "username": "shojaat.avash.ebrahimi",
-          "password": "shojaat1405S",
-          "file": "01-shojaat.avash.ebrahimi.html"
+          "username": "avash.ebrahimi",
+          "password": "123456"
         },
         {
           "name": "امیرحسین مولایی",
-          "username": "shojaat.amirhossein.molaei",
-          "password": "shojaat1405S",
-          "file": "01-shojaat.amirhossein.molaei.html"
+          "username": "amirhossein.molaei",
+          "password": "123456"
         },
         {
           "name": "امیررضا پوست شور",
-          "username": "shojaat.amirreza.poust.shour",
-          "password": "shojaat1405S",
-          "file": "01-shojaat.amirreza.poust.shour.html"
+          "username": "amirreza.poust.shour",
+          "password": "123456"
         },
         {
           "name": "امیرعلی رضایی مجد",
-          "username": "shojaat.amirali.rezaei.majd",
-          "password": "shojaat1405S",
-          "file": "01-shojaat.amirali.rezaei.majd.html"
+          "username": "amirali.rezaei.majd",
+          "password": "123456"
         },
         {
           "name": "بنیامین ملائی نعمتی",
-          "username": "shojaat.binyamin.malaei.nemati",
-          "password": "shojaat1405S",
-          "file": "01-shojaat.binyamin.malaei.nemati.html"
+          "username": "binyamin.malaei.nemati",
+          "password": "123456"
         },
         {
           "name": "حسام ملاغلام",
-          "username": "shojaat.hesam.malagholam",
-          "password": "shojaat1405S",
-          "file": "01-shojaat.hesam.malagholam.html"
+          "username": "hesam.malagholam",
+          "password": "123456"
         },
         {
           "name": "رادمان صفایی نیا",
-          "username": "shojaat.radman.safaei.nia",
-          "password": "shojaat1405S",
-          "file": "01-shojaat.radman.safaei.nia.html"
+          "username": "radman.safaei.nia",
+          "password": "123456"
         },
         {
           "name": "سامان رجایی خواه",
-          "username": "shojaat.saman.rajaee.khah",
-          "password": "shojaat1405S",
-          "file": "01-shojaat.saman.rajaee.khah.html"
+          "username": "saman.rajaee.khah",
+          "password": "123456"
         },
         {
           "name": "سیدمحمدطاهارشید ال اسلامی",
-          "username": "shojaat.seyedmohammadtaharashid.al",
-          "password": "shojaat1405S",
-          "file": "01-shojaat.seyedmohammadtaharashid.al.html"
+          "username": "seyedmohammadtaharashid.al",
+          "password": "123456"
         },
         {
           "name": "عرشیا محمدی",
-          "username": "shojaat.arshia.mohammadi",
-          "password": "shojaat1405S",
-          "file": "01-shojaat.arshia.mohammadi.html"
+          "username": "arshia.mohammadi",
+          "password": "123456"
         },
         {
           "name": "عرفان قره داغی",
-          "username": "shojaat.erfan.ghareh.daghi",
-          "password": "shojaat1405S",
-          "file": "01-shojaat.erfan.ghareh.daghi.html"
+          "username": "erfan.ghareh.daghi",
+          "password": "123456"
         },
         {
           "name": "علی غلامحسینی",
-          "username": "shojaat.ali.gholamhosseini",
-          "password": "shojaat1405S",
-          "file": "01-shojaat.ali.gholamhosseini.html"
+          "username": "ali.gholamhosseini",
+          "password": "123456"
         },
         {
           "name": "مجید وفائی",
-          "username": "shojaat.majid.vafaei",
-          "password": "shojaat1405S",
-          "file": "01-shojaat.majid.vafaei.html"
+          "username": "majid.vafaei",
+          "password": "123456"
         },
         {
           "name": "محمدحسین مهره ساز",
-          "username": "shojaat.mohammadhossein.mohre.saz",
-          "password": "shojaat1405S",
-          "file": "01-shojaat.mohammadhossein.mohre.saz.html"
+          "username": "mohammadhossein.mohre.saz",
+          "password": "123456"
         },
         {
           "name": "محمدرضا اکبری",
-          "username": "shojaat.mohammadreza.akbari",
-          "password": "shojaat1405S",
-          "file": "01-shojaat.mohammadreza.akbari.html"
+          "username": "mohammadreza.akbari",
+          "password": "123456"
         },
         {
           "name": "محمدطاها مرادی",
-          "username": "shojaat.mohammadtaha.moradi",
-          "password": "shojaat1405S",
-          "file": "01-shojaat.mohammadtaha.moradi.html"
+          "username": "mohammadtaha.moradi",
+          "password": "123456"
         },
         {
           "name": "محمدطاها مشائی",
-          "username": "shojaat.mohammadtaha.mashaei",
-          "password": "shojaat1405S",
-          "file": "01-shojaat.mohammadtaha.mashaei.html"
+          "username": "mohammadtaha.mashaei",
+          "password": "123456"
         },
         {
           "name": "محمدقاسم زاده زاده مومن",
-          "username": "shojaat.mohammadghasem.zadeh.zadeh.momen",
-          "password": "shojaat1405S",
-          "file": "01-shojaat.mohammadghasem.zadeh.zadeh.momen.html"
+          "username": "mohammadghasem.zadeh.zadeh.momen",
+          "password": "123456"
         },
         {
           "name": "محمدنیکان سلطانی",
-          "username": "shojaat.mohammadnikan.soltani",
-          "password": "shojaat1405S",
-          "file": "01-shojaat.mohammadnikan.soltani.html"
+          "username": "mohammadnikan.soltani",
+          "password": "123456"
         },
         {
           "name": "مهراد حسینی",
-          "username": "shojaat.mehrad.hosseini",
-          "password": "shojaat1405S",
-          "file": "01-shojaat.mehrad.hosseini.html"
+          "username": "mehrad.hosseini",
+          "password": "123456"
         },
         {
           "name": "مهراد رجبی",
-          "username": "shojaat.mehrad.rajabi",
-          "password": "shojaat1405S",
-          "file": "01-shojaat.mehrad.rajabi.html"
+          "username": "mehrad.rajabi",
+          "password": "123456"
         },
         {
           "name": "هامون یعقوبی",
-          "username": "shojaat.hamoun.yaghoubi",
-          "password": "shojaat1405S",
-          "file": "01-shojaat.hamoun.yaghoubi.html"
+          "username": "hamoun.yaghoubi",
+          "password": "123456"
         }
-      ],
-      "classSlug": "shojaat",
-      "classFilePrefix": "01-shojaat"
+      ]
     },
     {
       "code": "02",
-      "folder": "02-esmaeili-حسین اسماعیلی",
       "classTitle": "ششم اخلاص",
       "teacherName": "حسین اسماعیلی",
-      "studentNames": [
-        "آرش فروغی مجد",
-        "ارسلان بهمنی",
-        "امیرحسین حسن‌زاده",
-        "امیرعلی چهره قانی",
-        "شایان شاکری",
-        "شروین رزاقی",
-        "علی شعرباف",
-        "علی ناطقی مطلق",
-        "علیرضا نجفی",
-        "کیارش صمدی نسب",
-        "محمد ناطقی مطلق",
-        "محمداحسان زرگران",
-        "محمدرضا عبدالحسینی",
-        "محمدشایان جنگی",
-        "محمدصالح اصغری",
-        "محمدیاسین علیزاده",
-        "نیکان ایازی پور"
-      ],
+      "classSlug": "grade6.ekhlas",
+      "classFilePrefix": "02-grade6.ekhlas",
       "students": [
         {
           "name": "آرش فروغی مجد",
-          "username": "grade6.ekhlas.arash.foroughi.majd",
-          "password": "grade6ekhlas1405S",
-          "file": "02-grade6.ekhlas.arash.foroughi.majd.html"
+          "username": "arash.foroughi.majd",
+          "password": "123456"
         },
         {
           "name": "ارسلان بهمنی",
-          "username": "grade6.ekhlas.arsalan.bahmani",
-          "password": "grade6ekhlas1405S",
-          "file": "02-grade6.ekhlas.arsalan.bahmani.html"
+          "username": "arsalan.bahmani",
+          "password": "123456"
         },
         {
           "name": "امیرحسین حسن‌زاده",
-          "username": "grade6.ekhlas.amirhossein.hasan.zadeh",
-          "password": "grade6ekhlas1405S",
-          "file": "02-grade6.ekhlas.amirhossein.hasan.zadeh.html"
+          "username": "amirhossein.hasan.zadeh",
+          "password": "123456"
         },
         {
           "name": "امیرعلی چهره قانی",
-          "username": "grade6.ekhlas.amirali.chehre.ghani",
-          "password": "grade6ekhlas1405S",
-          "file": "02-grade6.ekhlas.amirali.chehre.ghani.html"
-        },
-        {
-          "name": "شایان شاکری",
-          "username": "grade6.ekhlas.shayan.shakeri",
-          "password": "grade6ekhlas1405S",
-          "file": "02-grade6.ekhlas.shayan.shakeri.html"
+          "username": "amirali.chehre.ghani",
+          "password": "123456"
         },
         {
           "name": "شروین رزاقی",
-          "username": "grade6.ekhlas.shervin.razaqi",
-          "password": "grade6ekhlas1405S",
-          "file": "02-grade6.ekhlas.shervin.razaqi.html"
+          "username": "shervin.razaqi",
+          "password": "123456"
         },
         {
           "name": "علی شعرباف",
-          "username": "grade6.ekhlas.ali.shahrbaf",
-          "password": "grade6ekhlas1405S",
-          "file": "02-grade6.ekhlas.ali.shahrbaf.html"
+          "username": "ali.shahrbaf",
+          "password": "123456"
         },
         {
           "name": "علی ناطقی مطلق",
-          "username": "grade6.ekhlas.ali.nateghi.motlagh",
-          "password": "grade6ekhlas1405S",
-          "file": "02-grade6.ekhlas.ali.nateghi.motlagh.html"
+          "username": "ali.nateghi.motlagh",
+          "password": "123456"
         },
         {
           "name": "علیرضا نجفی",
-          "username": "grade6.ekhlas.alireza.najafi",
-          "password": "grade6ekhlas1405S",
-          "file": "02-grade6.ekhlas.alireza.najafi.html"
+          "username": "alireza.najafi",
+          "password": "123456"
         },
         {
           "name": "کیارش صمدی نسب",
-          "username": "grade6.ekhlas.kiarash.samadi.nasab",
-          "password": "grade6ekhlas1405S",
-          "file": "02-grade6.ekhlas.kiarash.samadi.nasab.html"
+          "username": "kiarash.samadi.nasab",
+          "password": "123456"
         },
         {
           "name": "محمد ناطقی مطلق",
-          "username": "grade6.ekhlas.mohammad.nateghi.motlagh",
-          "password": "grade6ekhlas1405S",
-          "file": "02-grade6.ekhlas.mohammad.nateghi.motlagh.html"
+          "username": "mohammad.nateghi.motlagh",
+          "password": "123456"
         },
         {
           "name": "محمداحسان زرگران",
-          "username": "grade6.ekhlas.mohammadahsan.zargaran",
-          "password": "grade6ekhlas1405S",
-          "file": "02-grade6.ekhlas.mohammadahsan.zargaran.html"
+          "username": "mohammadahsan.zargaran",
+          "password": "123456"
         },
         {
           "name": "محمدرضا عبدالحسینی",
-          "username": "grade6.ekhlas.mohammadreza.abdolhosseini",
-          "password": "grade6ekhlas1405S",
-          "file": "02-grade6.ekhlas.mohammadreza.abdolhosseini.html"
+          "username": "mohammadreza.abdolhosseini",
+          "password": "123456"
         },
         {
           "name": "محمدشایان جنگی",
-          "username": "grade6.ekhlas.mohammadshayan.jangi",
-          "password": "grade6ekhlas1405S",
-          "file": "02-grade6.ekhlas.mohammadshayan.jangi.html"
+          "username": "mohammadshayan.jangi",
+          "password": "123456"
         },
         {
           "name": "محمدصالح اصغری",
-          "username": "grade6.ekhlas.mohammadsaleh.asghari",
-          "password": "grade6ekhlas1405S",
-          "file": "02-grade6.ekhlas.mohammadsaleh.asghari.html"
+          "username": "mohammadsaleh.asghari",
+          "password": "123456"
         },
         {
           "name": "محمدیاسین علیزاده",
-          "username": "grade6.ekhlas.mohammadyasin.alizadeh",
-          "password": "grade6ekhlas1405S",
-          "file": "02-grade6.ekhlas.mohammadyasin.alizadeh.html"
+          "username": "mohammadyasin.alizadeh",
+          "password": "123456"
         },
         {
           "name": "نیکان ایازی پور",
-          "username": "grade6.ekhlas.nikan.ayazi.pour",
-          "password": "grade6ekhlas1405S",
-          "file": "02-grade6.ekhlas.nikan.ayazi.pour.html"
+          "username": "nikan.ayazi.pour",
+          "password": "123456"
+        },
+        {
+          "name": "شایان شاکری",
+          "username": "shayan.shakeri",
+          "password": "123456"
         }
-      ],
-      "classSlug": "grade6.ekhlas",
-      "classFilePrefix": "02-grade6.ekhlas"
+      ]
     },
     {
       "code": "03",
-      "folder": "03-jafarian-زهرا جعفریان",
       "classTitle": "پنجم سخاوت",
       "teacherName": "زهرا جعفریان",
-      "studentNames": [
-        "اشکان بهره مند",
-        "امیدرضا امیری",
-        "امیر علی دریایی",
-        "امیرکیان محمدزاده",
-        "پدرام بیدگلی",
-        "حسین حسین یزدی",
-        "سید امیر علی رشید الاسلامی",
-        "سید پارمید سادات میر ئی",
-        "سید محمدرضا طاهری",
-        "علیرضا صفری نوا",
-        "علیرضا معماریان",
-        "کارن شیرخوان",
-        "کیانمهر گزلخانی",
-        "محمد متین جندقی",
-        "محمد یاسین اله مرادی",
-        "محمداحسان عباسی",
-        "محمدامین بختیاری پور",
-        "محمدحسین فدوی",
-        "محمدکیان سعادتمند",
-        "محمدمحسن همپایی",
-        "محمدمهراد مردانی",
-        "مهدیار استادی",
-        "مهرداد حیدر حسینی",
-        "مهرداد سپاهی"
-      ],
+      "classSlug": "grade5.sekhavat",
+      "classFilePrefix": "03-grade5.sekhavat",
       "students": [
         {
           "name": "اشکان بهره مند",
-          "username": "grade5.sekhavat.ashkan.behre.mand",
-          "password": "grade5sekhavat1405S",
-          "file": "03-grade5.sekhavat.ashkan.behre.mand.html"
+          "username": "ashkan.behre.mand",
+          "password": "123456"
         },
         {
           "name": "امیدرضا امیری",
-          "username": "grade5.sekhavat.omidreza.amiri",
-          "password": "grade5sekhavat1405S",
-          "file": "03-grade5.sekhavat.omidreza.amiri.html"
+          "username": "omidreza.amiri",
+          "password": "123456"
         },
         {
           "name": "امیر علی دریایی",
-          "username": "grade5.sekhavat.amir.ali.daryaei",
-          "password": "grade5sekhavat1405S",
-          "file": "03-grade5.sekhavat.amir.ali.daryaei.html"
+          "username": "amir.ali.daryaei",
+          "password": "123456"
         },
         {
           "name": "امیرکیان محمدزاده",
-          "username": "grade5.sekhavat.amirkeyan.mohammadzadeh",
-          "password": "grade5sekhavat1405S",
-          "file": "03-grade5.sekhavat.amirkeyan.mohammadzadeh.html"
+          "username": "amirkeyan.mohammadzadeh",
+          "password": "123456"
         },
         {
           "name": "پدرام بیدگلی",
-          "username": "grade5.sekhavat.pedram.bidgoli",
-          "password": "grade5sekhavat1405S",
-          "file": "03-grade5.sekhavat.pedram.bidgoli.html"
+          "username": "pedram.bidgoli",
+          "password": "123456"
         },
         {
           "name": "حسین حسین یزدی",
-          "username": "grade5.sekhavat.hossein.hossein.yazdi",
-          "password": "grade5sekhavat1405S",
-          "file": "03-grade5.sekhavat.hossein.hossein.yazdi.html"
+          "username": "hossein.hossein.yazdi",
+          "password": "123456"
         },
         {
           "name": "سید امیر علی رشید الاسلامی",
-          "username": "grade5.sekhavat.seyed.amir.ali.rashid.aleslami",
-          "password": "grade5sekhavat1405S",
-          "file": "03-grade5.sekhavat.seyed.amir.ali.rashid.aleslami.html"
+          "username": "seyed.amir.ali.rashid.aleslami",
+          "password": "123456"
         },
         {
           "name": "سید پارمید سادات میر ئی",
-          "username": "grade5.sekhavat.seyed.parmid.sadat.mir.ei",
-          "password": "grade5sekhavat1405S",
-          "file": "03-grade5.sekhavat.seyed.parmid.sadat.mir.ei.html"
+          "username": "seyed.parmid.sadat.mir.ei",
+          "password": "123456"
         },
         {
           "name": "سید محمدرضا طاهری",
-          "username": "grade5.sekhavat.seyed.mohammadreza.taheri",
-          "password": "grade5sekhavat1405S",
-          "file": "03-grade5.sekhavat.seyed.mohammadreza.taheri.html"
+          "username": "seyed.mohammadreza.taheri",
+          "password": "123456"
         },
         {
           "name": "علیرضا صفری نوا",
-          "username": "grade5.sekhavat.alireza.safari.nava",
-          "password": "grade5sekhavat1405S",
-          "file": "03-grade5.sekhavat.alireza.safari.nava.html"
+          "username": "alireza.safari.nava",
+          "password": "123456"
         },
         {
           "name": "علیرضا معماریان",
-          "username": "grade5.sekhavat.alireza.memarian",
-          "password": "grade5sekhavat1405S",
-          "file": "03-grade5.sekhavat.alireza.memarian.html"
+          "username": "alireza.memarian",
+          "password": "123456"
         },
         {
           "name": "کارن شیرخوان",
-          "username": "grade5.sekhavat.karen.shirkhvan",
-          "password": "grade5sekhavat1405S",
-          "file": "03-grade5.sekhavat.karen.shirkhvan.html"
+          "username": "karen.shirkhvan",
+          "password": "123456"
         },
         {
           "name": "کیانمهر گزلخانی",
-          "username": "grade5.sekhavat.kianmehr.gozalkhani",
-          "password": "grade5sekhavat1405S",
-          "file": "03-grade5.sekhavat.kianmehr.gozalkhani.html"
+          "username": "kianmehr.gozalkhani",
+          "password": "123456"
         },
         {
           "name": "محمد متین جندقی",
-          "username": "grade5.sekhavat.mohammad.matin.jondaghi",
-          "password": "grade5sekhavat1405S",
-          "file": "03-grade5.sekhavat.mohammad.matin.jondaghi.html"
+          "username": "mohammad.matin.jondaghi",
+          "password": "123456"
         },
         {
           "name": "محمد یاسین اله مرادی",
-          "username": "grade5.sekhavat.mohammad.yasin.elah.moradi",
-          "password": "grade5sekhavat1405S",
-          "file": "03-grade5.sekhavat.mohammad.yasin.elah.moradi.html"
+          "username": "mohammad.yasin.elah.moradi",
+          "password": "123456"
         },
         {
           "name": "محمداحسان عباسی",
-          "username": "grade5.sekhavat.mohammadahsan.abbasi",
-          "password": "grade5sekhavat1405S",
-          "file": "03-grade5.sekhavat.mohammadahsan.abbasi.html"
+          "username": "mohammadahsan.abbasi",
+          "password": "123456"
         },
         {
           "name": "محمدامین بختیاری پور",
-          "username": "grade5.sekhavat.mohammadamin.bakhtiari.pour",
-          "password": "grade5sekhavat1405S",
-          "file": "03-grade5.sekhavat.mohammadamin.bakhtiari.pour.html"
+          "username": "mohammadamin.bakhtiari.pour",
+          "password": "123456"
         },
         {
           "name": "محمدحسین فدوی",
-          "username": "grade5.sekhavat.mohammadhossein.fadavi",
-          "password": "grade5sekhavat1405S",
-          "file": "03-grade5.sekhavat.mohammadhossein.fadavi.html"
+          "username": "mohammadhossein.fadavi",
+          "password": "123456"
         },
         {
           "name": "محمدکیان سعادتمند",
-          "username": "grade5.sekhavat.mohammadkeyan.saadatmand",
-          "password": "grade5sekhavat1405S",
-          "file": "03-grade5.sekhavat.mohammadkeyan.saadatmand.html"
+          "username": "mohammadkeyan.saadatmand",
+          "password": "123456"
         },
         {
           "name": "محمدمحسن همپایی",
-          "username": "grade5.sekhavat.mohammadmohsen.hampaei",
-          "password": "grade5sekhavat1405S",
-          "file": "03-grade5.sekhavat.mohammadmohsen.hampaei.html"
+          "username": "mohammadmohsen.hampaei",
+          "password": "123456"
         },
         {
           "name": "محمدمهراد مردانی",
-          "username": "grade5.sekhavat.mohammadmehrad.mardani",
-          "password": "grade5sekhavat1405S",
-          "file": "03-grade5.sekhavat.mohammadmehrad.mardani.html"
+          "username": "mohammadmehrad.mardani",
+          "password": "123456"
         },
         {
           "name": "مهدیار استادی",
-          "username": "grade5.sekhavat.mahdiyar.ostadi",
-          "password": "grade5sekhavat1405S",
-          "file": "03-grade5.sekhavat.mahdiyar.ostadi.html"
+          "username": "mahdiyar.ostadi",
+          "password": "123456"
         },
         {
           "name": "مهرداد حیدر حسینی",
-          "username": "grade5.sekhavat.mehrdad.heidar.hosseini",
-          "password": "grade5sekhavat1405S",
-          "file": "03-grade5.sekhavat.mehrdad.heidar.hosseini.html"
+          "username": "mehrdad.heidar.hosseini",
+          "password": "123456"
         },
         {
           "name": "مهرداد سپاهی",
-          "username": "grade5.sekhavat.mehrdad.sepahi",
-          "password": "grade5sekhavat1405S",
-          "file": "03-grade5.sekhavat.mehrdad.sepahi.html"
+          "username": "mehrdad.sepahi",
+          "password": "123456"
         }
-      ],
-      "classSlug": "grade5.sekhavat",
-      "classFilePrefix": "03-grade5.sekhavat"
+      ]
     },
     {
       "code": "04",
-      "folder": "04-shokrollahi-زهرا شکرالهی",
       "classTitle": "ششم ایمان",
       "teacherName": "زهرا شکرالهی",
-      "studentNames": [
-        "امیرحسین حسن زاده",
-        "باراد شفیعی",
-        "پرهام کرمانی",
-        "حسین فهیمی",
-        "علی ادبی",
-        "علی اکبرشریف زاده",
-        "کسری خان زرین",
-        "کوروش علی بیک لی",
-        "محمدآرش قمی پور",
-        "محمدحسین محبعلی",
-        "محمدسین اصدیق",
-        "محمدمهدی چهره قانی",
-        "محمدیاسین عطایی",
-        "محممدعرفان سیف زاده",
-        "یوسف باقری منش"
-      ],
+      "classSlug": "grade6.iman",
+      "classFilePrefix": "04-grade6.iman",
       "students": [
         {
-          "name": "امیرحسین حسن زاده",
-          "username": "grade6.iman.amirhossein.hasan.zadeh2",
-          "password": "grade6iman1405S",
-          "file": "04-grade6.iman.amirhossein.hasan.zadeh2.html"
-        },
-        {
           "name": "باراد شفیعی",
-          "username": "grade6.iman.barad.shafiei",
-          "password": "grade6iman1405S",
-          "file": "04-grade6.iman.barad.shafiei.html"
+          "username": "barad.shafiei",
+          "password": "123456"
         },
         {
           "name": "پرهام کرمانی",
-          "username": "grade6.iman.parham.kermani",
-          "password": "grade6iman1405S",
-          "file": "04-grade6.iman.parham.kermani.html"
+          "username": "parham.kermani",
+          "password": "123456"
         },
         {
           "name": "حسین فهیمی",
-          "username": "grade6.iman.hossein.fahimi",
-          "password": "grade6iman1405S",
-          "file": "04-grade6.iman.hossein.fahimi.html"
+          "username": "hossein.fahimi",
+          "password": "123456"
         },
         {
           "name": "علی ادبی",
-          "username": "grade6.iman.ali.adabi",
-          "password": "grade6iman1405S",
-          "file": "04-grade6.iman.ali.adabi.html"
+          "username": "ali.adabi",
+          "password": "123456"
         },
         {
           "name": "علی اکبرشریف زاده",
-          "username": "grade6.iman.ali.akbarsharif.zadeh",
-          "password": "grade6iman1405S",
-          "file": "04-grade6.iman.ali.akbarsharif.zadeh.html"
+          "username": "ali.akbarsharif.zadeh",
+          "password": "123456"
         },
         {
           "name": "کسری خان زرین",
-          "username": "grade6.iman.kasra.khan.zarin",
-          "password": "grade6iman1405S",
-          "file": "04-grade6.iman.kasra.khan.zarin.html"
+          "username": "kasra.khan.zarin",
+          "password": "123456"
         },
         {
           "name": "کوروش علی بیک لی",
-          "username": "grade6.iman.kourosh.ali.bik.li",
-          "password": "grade6iman1405S",
-          "file": "04-grade6.iman.kourosh.ali.bik.li.html"
+          "username": "kourosh.ali.bik.li",
+          "password": "123456"
         },
         {
           "name": "محمدآرش قمی پور",
-          "username": "grade6.iman.mohammadarash.qomi.pour",
-          "password": "grade6iman1405S",
-          "file": "04-grade6.iman.mohammadarash.qomi.pour.html"
+          "username": "mohammadarash.qomi.pour",
+          "password": "123456"
         },
         {
           "name": "محمدحسین محبعلی",
-          "username": "grade6.iman.mohammadhossein.mohbeali",
-          "password": "grade6iman1405S",
-          "file": "04-grade6.iman.mohammadhossein.mohbeali.html"
+          "username": "mohammadhossein.mohbeali",
+          "password": "123456"
         },
         {
           "name": "محمدسین اصدیق",
-          "username": "grade6.iman.mohammadsin.asdigh",
-          "password": "grade6iman1405S",
-          "file": "04-grade6.iman.mohammadsin.asdigh.html"
+          "username": "mohammadsin.asdigh",
+          "password": "123456"
         },
         {
           "name": "محمدمهدی چهره قانی",
-          "username": "grade6.iman.mohammadmahdi.chehre.ghani",
-          "password": "grade6iman1405S",
-          "file": "04-grade6.iman.mohammadmahdi.chehre.ghani.html"
+          "username": "mohammadmahdi.chehre.ghani",
+          "password": "123456"
         },
         {
           "name": "محمدیاسین عطایی",
-          "username": "grade6.iman.mohammadyasin.ataei",
-          "password": "grade6iman1405S",
-          "file": "04-grade6.iman.mohammadyasin.ataei.html"
+          "username": "mohammadyasin.ataei",
+          "password": "123456"
         },
         {
           "name": "محممدعرفان سیف زاده",
-          "username": "grade6.iman.mohammaderfan.seif.zadeh",
-          "password": "grade6iman1405S",
-          "file": "04-grade6.iman.mohammaderfan.seif.zadeh.html"
+          "username": "mohammaderfan.seif.zadeh",
+          "password": "123456"
         },
         {
           "name": "یوسف باقری منش",
-          "username": "grade6.iman.yousef.bagheri.manesh",
-          "password": "grade6iman1405S",
-          "file": "04-grade6.iman.yousef.bagheri.manesh.html"
+          "username": "yousef.bagheri.manesh",
+          "password": "123456"
+        },
+        {
+          "name": "امیرحسین حسن زاده",
+          "username": "amirhossein.hasan.zadeh2",
+          "password": "123456"
         }
-      ],
-      "classSlug": "grade6.iman",
-      "classFilePrefix": "04-grade6.iman"
+      ]
     },
     {
       "code": "05",
-      "folder": "05-hosseinzadeh.yazdi-سمیرا حسین‌زاده یزدی",
       "classTitle": "چهارم عدالت",
       "teacherName": "سمیرا حسین‌زاده یزدی",
-      "studentNames": [
-        "آراز محمدی",
-        "اردلان سراجی",
-        "امیرسالارموسوی نیا",
-        "بردیا اله یاری",
-        "بنیامین ذاکری",
-        "بهراد حاجی غلامی",
-        "حسین زاهدی",
-        "رادین چهره قانی",
-        "سامیار احمدخانی",
-        "سید محمدامین حسینی اصل",
-        "سیدعلی حسینی",
-        "سیدکیان سیدی",
-        "عرفان پاک سرت",
-        "علی اکبری",
-        "علی سام عبدالهی",
-        "کارن صمدی نسب",
-        "کوروش جمشید زاده",
-        "محمدامین صدیق",
-        "محمدپرهام قراباغی",
-        "مهران جندقی",
-        "نیکان نژادلطفی"
-      ],
+      "classSlug": "grade4.edalat",
+      "classFilePrefix": "05-grade4.edalat",
       "students": [
         {
           "name": "آراز محمدی",
-          "username": "grade4.edalat.araz.mohammadi",
-          "password": "grade4edalat1405S",
-          "file": "05-grade4.edalat.araz.mohammadi.html"
+          "username": "araz.mohammadi",
+          "password": "123456"
         },
         {
           "name": "اردلان سراجی",
-          "username": "grade4.edalat.ardalan.saraji",
-          "password": "grade4edalat1405S",
-          "file": "05-grade4.edalat.ardalan.saraji.html"
+          "username": "ardalan.saraji",
+          "password": "123456"
         },
         {
           "name": "امیرسالارموسوی نیا",
-          "username": "grade4.edalat.amirsalarmousavi.nia",
-          "password": "grade4edalat1405S",
-          "file": "05-grade4.edalat.amirsalarmousavi.nia.html"
+          "username": "amirsalarmousavi.nia",
+          "password": "123456"
         },
         {
           "name": "بردیا اله یاری",
-          "username": "grade4.edalat.bardia.elah.yari",
-          "password": "grade4edalat1405S",
-          "file": "05-grade4.edalat.bardia.elah.yari.html"
+          "username": "bardia.elah.yari",
+          "password": "123456"
         },
         {
           "name": "بنیامین ذاکری",
-          "username": "grade4.edalat.binyamin.zakeri",
-          "password": "grade4edalat1405S",
-          "file": "05-grade4.edalat.binyamin.zakeri.html"
+          "username": "binyamin.zakeri",
+          "password": "123456"
         },
         {
           "name": "بهراد حاجی غلامی",
-          "username": "grade4.edalat.behrad.haji.gholami",
-          "password": "grade4edalat1405S",
-          "file": "05-grade4.edalat.behrad.haji.gholami.html"
+          "username": "behrad.haji.gholami",
+          "password": "123456"
         },
         {
           "name": "حسین زاهدی",
-          "username": "grade4.edalat.hossein.zahedi",
-          "password": "grade4edalat1405S",
-          "file": "05-grade4.edalat.hossein.zahedi.html"
+          "username": "hossein.zahedi",
+          "password": "123456"
         },
         {
           "name": "رادین چهره قانی",
-          "username": "grade4.edalat.radin.chehre.ghani",
-          "password": "grade4edalat1405S",
-          "file": "05-grade4.edalat.radin.chehre.ghani.html"
+          "username": "radin.chehre.ghani",
+          "password": "123456"
         },
         {
           "name": "سامیار احمدخانی",
-          "username": "grade4.edalat.samyar.ahmadkhani",
-          "password": "grade4edalat1405S",
-          "file": "05-grade4.edalat.samyar.ahmadkhani.html"
+          "username": "samyar.ahmadkhani",
+          "password": "123456"
         },
         {
           "name": "سید محمدامین حسینی اصل",
-          "username": "grade4.edalat.seyed.mohammadamin.hosseini.asl",
-          "password": "grade4edalat1405S",
-          "file": "05-grade4.edalat.seyed.mohammadamin.hosseini.asl.html"
+          "username": "seyed.mohammadamin.hosseini.asl",
+          "password": "123456"
         },
         {
           "name": "سیدعلی حسینی",
-          "username": "grade4.edalat.seyedali.hosseini",
-          "password": "grade4edalat1405S",
-          "file": "05-grade4.edalat.seyedali.hosseini.html"
+          "username": "seyedali.hosseini",
+          "password": "123456"
         },
         {
           "name": "سیدکیان سیدی",
-          "username": "grade4.edalat.seyedkeyan.seyedi",
-          "password": "grade4edalat1405S",
-          "file": "05-grade4.edalat.seyedkeyan.seyedi.html"
+          "username": "seyedkeyan.seyedi",
+          "password": "123456"
         },
         {
           "name": "عرفان پاک سرت",
-          "username": "grade4.edalat.erfan.pak.serat",
-          "password": "grade4edalat1405S",
-          "file": "05-grade4.edalat.erfan.pak.serat.html"
+          "username": "erfan.pak.serat",
+          "password": "123456"
         },
         {
           "name": "علی اکبری",
-          "username": "grade4.edalat.ali.akbari",
-          "password": "grade4edalat1405S",
-          "file": "05-grade4.edalat.ali.akbari.html"
+          "username": "ali.akbari",
+          "password": "123456"
         },
         {
           "name": "علی سام عبدالهی",
-          "username": "grade4.edalat.ali.sam.abdollahi",
-          "password": "grade4edalat1405S",
-          "file": "05-grade4.edalat.ali.sam.abdollahi.html"
+          "username": "ali.sam.abdollahi",
+          "password": "123456"
         },
         {
           "name": "کارن صمدی نسب",
-          "username": "grade4.edalat.karen.samadi.nasab",
-          "password": "grade4edalat1405S",
-          "file": "05-grade4.edalat.karen.samadi.nasab.html"
+          "username": "karen.samadi.nasab",
+          "password": "123456"
         },
         {
           "name": "کوروش جمشید زاده",
-          "username": "grade4.edalat.kourosh.jamshid.zadeh",
-          "password": "grade4edalat1405S",
-          "file": "05-grade4.edalat.kourosh.jamshid.zadeh.html"
+          "username": "kourosh.jamshid.zadeh",
+          "password": "123456"
         },
         {
           "name": "محمدامین صدیق",
-          "username": "grade4.edalat.mohammadamin.sedigh",
-          "password": "grade4edalat1405S",
-          "file": "05-grade4.edalat.mohammadamin.sedigh.html"
+          "username": "mohammadamin.sedigh",
+          "password": "123456"
         },
         {
           "name": "محمدپرهام قراباغی",
-          "username": "grade4.edalat.mohammadparham.gharabaghi",
-          "password": "grade4edalat1405S",
-          "file": "05-grade4.edalat.mohammadparham.gharabaghi.html"
+          "username": "mohammadparham.gharabaghi",
+          "password": "123456"
         },
         {
           "name": "مهران جندقی",
-          "username": "grade4.edalat.mehran.jondaghi",
-          "password": "grade4edalat1405S",
-          "file": "05-grade4.edalat.mehran.jondaghi.html"
+          "username": "mehran.jondaghi",
+          "password": "123456"
         },
         {
           "name": "نیکان نژادلطفی",
-          "username": "grade4.edalat.nikan.nejadlotfi",
-          "password": "grade4edalat1405S",
-          "file": "05-grade4.edalat.nikan.nejadlotfi.html"
+          "username": "nikan.nejadlotfi",
+          "password": "123456"
         }
-      ],
-      "classSlug": "grade4.edalat",
-      "classFilePrefix": "05-grade4.edalat"
+      ]
     },
     {
       "code": "06",
-      "folder": "06-moeini-فرزانه معینی‌خواه",
-      "classTitle": "کوشش",
+      "classTitle": "طراوت",
       "teacherName": "فرزانه معینی‌خواه",
-      "studentNames": [
-        "آراد پاک نژاد",
-        "آرتین بیجندی",
-        "آرمان یوسف زاده",
-        "آرمین یزدی",
-        "امیر حسین صابری بیدگلی",
-        "امیراشکان آسایش",
-        "امیررضا فهیمی",
-        "امیرعلی مرادی",
-        "رهام فراهانی",
-        "سهیل فدوی صامتی",
-        "سید محمود حسینی",
-        "علی بختیاری زاده",
-        "علی طالبی دارابی",
-        "محمدحسین اسماعیل زاده",
-        "محمدحسین کاظمی راد",
-        "محمدحسین محمدی",
-        "محمدسعادتمند -",
-        "مهدی کلامی",
-        "مهراد زندی",
-        "نیهاد عبدالهی",
-        "هانی دهقانی"
-      ],
+      "classSlug": "kooshesh",
+      "classFilePrefix": "06-kooshesh",
       "students": [
         {
           "name": "آراد پاک نژاد",
-          "username": "kooshesh.arad.pak.nejad",
-          "password": "kooshesh1405S",
-          "file": "06-kooshesh.arad.pak.nejad.html"
+          "username": "arad.pak.nejad",
+          "password": "123456"
         },
         {
           "name": "آرتین بیجندی",
-          "username": "kooshesh.artin.bijandi",
-          "password": "kooshesh1405S",
-          "file": "06-kooshesh.artin.bijandi.html"
+          "username": "artin.bijandi",
+          "password": "123456"
         },
         {
           "name": "آرمان یوسف زاده",
-          "username": "kooshesh.arman.yousef.zadeh",
-          "password": "kooshesh1405S",
-          "file": "06-kooshesh.arman.yousef.zadeh.html"
+          "username": "arman.yousef.zadeh",
+          "password": "123456"
         },
         {
           "name": "آرمین یزدی",
-          "username": "kooshesh.armin.yazdi",
-          "password": "kooshesh1405S",
-          "file": "06-kooshesh.armin.yazdi.html"
+          "username": "armin.yazdi",
+          "password": "123456"
         },
         {
           "name": "امیر حسین صابری بیدگلی",
-          "username": "kooshesh.amir.hossein.saberi.bidgoli",
-          "password": "kooshesh1405S",
-          "file": "06-kooshesh.amir.hossein.saberi.bidgoli.html"
+          "username": "amir.hossein.saberi.bidgoli",
+          "password": "123456"
         },
         {
           "name": "امیراشکان آسایش",
-          "username": "kooshesh.amirashkan.asayesh",
-          "password": "kooshesh1405S",
-          "file": "06-kooshesh.amirashkan.asayesh.html"
+          "username": "amirashkan.asayesh",
+          "password": "123456"
         },
         {
           "name": "امیررضا فهیمی",
-          "username": "kooshesh.amirreza.fahimi",
-          "password": "kooshesh1405S",
-          "file": "06-kooshesh.amirreza.fahimi.html"
+          "username": "amirreza.fahimi",
+          "password": "123456"
         },
         {
           "name": "امیرعلی مرادی",
-          "username": "kooshesh.amirali.moradi",
-          "password": "kooshesh1405S",
-          "file": "06-kooshesh.amirali.moradi.html"
+          "username": "amirali.moradi",
+          "password": "123456"
         },
         {
           "name": "رهام فراهانی",
-          "username": "kooshesh.roham.farahani",
-          "password": "kooshesh1405S",
-          "file": "06-kooshesh.roham.farahani.html"
+          "username": "roham.farahani",
+          "password": "123456"
         },
         {
           "name": "سهیل فدوی صامتی",
-          "username": "kooshesh.soheil.fadavi.sameti",
-          "password": "kooshesh1405S",
-          "file": "06-kooshesh.soheil.fadavi.sameti.html"
+          "username": "soheil.fadavi.sameti",
+          "password": "123456"
         },
         {
           "name": "سید محمود حسینی",
-          "username": "kooshesh.seyed.mahmoud.hosseini",
-          "password": "kooshesh1405S",
-          "file": "06-kooshesh.seyed.mahmoud.hosseini.html"
+          "username": "seyed.mahmoud.hosseini",
+          "password": "123456"
         },
         {
           "name": "علی بختیاری زاده",
-          "username": "kooshesh.ali.bakhtiari.zadeh",
-          "password": "kooshesh1405S",
-          "file": "06-kooshesh.ali.bakhtiari.zadeh.html"
+          "username": "ali.bakhtiari.zadeh",
+          "password": "123456"
         },
         {
           "name": "علی طالبی دارابی",
-          "username": "kooshesh.ali.talebi.darabi",
-          "password": "kooshesh1405S",
-          "file": "06-kooshesh.ali.talebi.darabi.html"
+          "username": "ali.talebi.darabi",
+          "password": "123456"
         },
         {
           "name": "محمدحسین اسماعیل زاده",
-          "username": "kooshesh.mohammadhossein.esmaeil.zadeh",
-          "password": "kooshesh1405S",
-          "file": "06-kooshesh.mohammadhossein.esmaeil.zadeh.html"
+          "username": "mohammadhossein.esmaeil.zadeh",
+          "password": "123456"
         },
         {
           "name": "محمدحسین کاظمی راد",
-          "username": "kooshesh.mohammadhossein.kazemi.rad",
-          "password": "kooshesh1405S",
-          "file": "06-kooshesh.mohammadhossein.kazemi.rad.html"
+          "username": "mohammadhossein.kazemi.rad",
+          "password": "123456"
         },
         {
           "name": "محمدحسین محمدی",
-          "username": "kooshesh.mohammadhossein.mohammadi",
-          "password": "kooshesh1405S",
-          "file": "06-kooshesh.mohammadhossein.mohammadi.html"
+          "username": "mohammadhossein.mohammadi",
+          "password": "123456"
         },
         {
           "name": "محمدسعادتمند -",
-          "username": "kooshesh.mohammadsaadatmand",
-          "password": "kooshesh1405S",
-          "file": "06-kooshesh.mohammadsaadatmand.html"
+          "username": "mohammadsaadatmand",
+          "password": "123456"
         },
         {
           "name": "مهدی کلامی",
-          "username": "kooshesh.mahdi.kalami",
-          "password": "kooshesh1405S",
-          "file": "06-kooshesh.mahdi.kalami.html"
+          "username": "mahdi.kalami",
+          "password": "123456"
         },
         {
           "name": "مهراد زندی",
-          "username": "kooshesh.mehrad.zandi",
-          "password": "kooshesh1405S",
-          "file": "06-kooshesh.mehrad.zandi.html"
+          "username": "mehrad.zandi",
+          "password": "123456"
         },
         {
           "name": "نیهاد عبدالهی",
-          "username": "kooshesh.nihad.abdollahi",
-          "password": "kooshesh1405S",
-          "file": "06-kooshesh.nihad.abdollahi.html"
+          "username": "nihad.abdollahi",
+          "password": "123456"
         },
         {
           "name": "هانی دهقانی",
-          "username": "kooshesh.hani.dehghani",
-          "password": "kooshesh1405S",
-          "file": "06-kooshesh.hani.dehghani.html"
+          "username": "hani.dehghani",
+          "password": "123456"
         }
-      ],
-      "classSlug": "kooshesh",
-      "classFilePrefix": "06-kooshesh"
+      ]
     },
     {
       "code": "07",
-      "folder": "07-bahadori-فهیمه بهادری",
       "classTitle": "پویش",
       "teacherName": "فهیمه بهادری",
-      "studentNames": [
-        "آراد بزرگواری",
-        "ارشیا آبکار",
-        "امیرعلی زند",
-        "رادمان رفیعی",
-        "سید حسین خلیلی",
-        "سید حسین موسوی",
-        "علی رضوان",
-        "فرهاد علی زادگان",
-        "محمدپرهام نیک خواه",
-        "مهدی اسدی اربابی"
-      ],
+      "classSlug": "pooyesh",
+      "classFilePrefix": "07-pooyesh",
       "students": [
         {
           "name": "آراد بزرگواری",
-          "username": "pooyesh.arad.bozorgvari",
-          "password": "pooyesh1405S",
-          "file": "07-pooyesh.arad.bozorgvari.html"
+          "username": "arad.bozorgvari",
+          "password": "123456"
         },
         {
           "name": "ارشیا آبکار",
-          "username": "pooyesh.arshia.abkar",
-          "password": "pooyesh1405S",
-          "file": "07-pooyesh.arshia.abkar.html"
+          "username": "arshia.abkar",
+          "password": "123456"
         },
         {
           "name": "امیرعلی زند",
-          "username": "pooyesh.amirali.zand",
-          "password": "pooyesh1405S",
-          "file": "07-pooyesh.amirali.zand.html"
+          "username": "amirali.zand",
+          "password": "123456"
         },
         {
           "name": "رادمان رفیعی",
-          "username": "pooyesh.radman.rafiei",
-          "password": "pooyesh1405S",
-          "file": "07-pooyesh.radman.rafiei.html"
+          "username": "radman.rafiei",
+          "password": "123456"
         },
         {
           "name": "سید حسین خلیلی",
-          "username": "pooyesh.seyed.hossein.khalili",
-          "password": "pooyesh1405S",
-          "file": "07-pooyesh.seyed.hossein.khalili.html"
+          "username": "seyed.hossein.khalili",
+          "password": "123456"
         },
         {
           "name": "سید حسین موسوی",
-          "username": "pooyesh.seyed.hossein.mousavi",
-          "password": "pooyesh1405S",
-          "file": "07-pooyesh.seyed.hossein.mousavi.html"
+          "username": "seyed.hossein.mousavi",
+          "password": "123456"
         },
         {
           "name": "علی رضوان",
-          "username": "pooyesh.ali.rezvan",
-          "password": "pooyesh1405S",
-          "file": "07-pooyesh.ali.rezvan.html"
+          "username": "ali.rezvan",
+          "password": "123456"
         },
         {
           "name": "فرهاد علی زادگان",
-          "username": "pooyesh.farhad.ali.zadegan",
-          "password": "pooyesh1405S",
-          "file": "07-pooyesh.farhad.ali.zadegan.html"
+          "username": "farhad.ali.zadegan",
+          "password": "123456"
         },
         {
           "name": "محمدپرهام نیک خواه",
-          "username": "pooyesh.mohammadparham.nik.khah",
-          "password": "pooyesh1405S",
-          "file": "07-pooyesh.mohammadparham.nik.khah.html"
+          "username": "mohammadparham.nik.khah",
+          "password": "123456"
         },
         {
           "name": "مهدی اسدی اربابی",
-          "username": "pooyesh.mahdi.asadi.arababi",
-          "password": "pooyesh1405S",
-          "file": "07-pooyesh.mahdi.asadi.arababi.html"
+          "username": "mahdi.asadi.arababi",
+          "password": "123456"
         }
-      ],
-      "classSlug": "pooyesh",
-      "classFilePrefix": "07-pooyesh"
+      ]
     },
     {
       "code": "08",
-      "folder": "08-mohtraram-محترم",
       "classTitle": "محبت",
       "teacherName": "محترم",
-      "studentNames": [
-        "آراد غلامزاده",
-        "آراد فراهانی",
-        "آرتا جباری",
-        "ارمیا اکبری",
-        "امیرعباس جعفرپور",
-        "پارسا مالکی نژاد",
-        "پرهام فراهانی",
-        "رادوین کچوئی",
-        "رادین کچوئی",
-        "سامیار فرجی",
-        "شهریار شاه مرادی",
-        "علیرضا شجری",
-        "کیارش کریمی",
-        "مانیار بیرام نژاد",
-        "متین دوست پرور",
-        "محمد سهیل میرزا زاده",
-        "محمد معین میرزائی",
-        "محمدرادین زندیه",
-        "یونا اصفهانیان"
-      ],
+      "classSlug": "mohabbat",
+      "classFilePrefix": "08-mohabbat",
       "students": [
         {
           "name": "آراد غلامزاده",
-          "username": "mohabbat.arad.gholamzadeh",
-          "password": "mohabbat1405S",
-          "file": "08-mohabbat.arad.gholamzadeh.html"
+          "username": "arad.gholamzadeh",
+          "password": "123456"
         },
         {
           "name": "آراد فراهانی",
-          "username": "mohabbat.arad.farahani",
-          "password": "mohabbat1405S",
-          "file": "08-mohabbat.arad.farahani.html"
+          "username": "arad.farahani",
+          "password": "123456"
         },
         {
           "name": "آرتا جباری",
-          "username": "mohabbat.arta.jabari",
-          "password": "mohabbat1405S",
-          "file": "08-mohabbat.arta.jabari.html"
+          "username": "arta.jabari",
+          "password": "123456"
         },
         {
           "name": "ارمیا اکبری",
-          "username": "mohabbat.ermia.akbari",
-          "password": "mohabbat1405S",
-          "file": "08-mohabbat.ermia.akbari.html"
+          "username": "ermia.akbari",
+          "password": "123456"
         },
         {
           "name": "امیرعباس جعفرپور",
-          "username": "mohabbat.amirabbas.jafarpour",
-          "password": "mohabbat1405S",
-          "file": "08-mohabbat.amirabbas.jafarpour.html"
+          "username": "amirabbas.jafarpour",
+          "password": "123456"
         },
         {
           "name": "پارسا مالکی نژاد",
-          "username": "mohabbat.parsa.maleki.nejad",
-          "password": "mohabbat1405S",
-          "file": "08-mohabbat.parsa.maleki.nejad.html"
+          "username": "parsa.maleki.nejad",
+          "password": "123456"
         },
         {
           "name": "پرهام فراهانی",
-          "username": "mohabbat.parham.farahani",
-          "password": "mohabbat1405S",
-          "file": "08-mohabbat.parham.farahani.html"
+          "username": "parham.farahani",
+          "password": "123456"
         },
         {
           "name": "رادوین کچوئی",
-          "username": "mohabbat.radvin.kachouei",
-          "password": "mohabbat1405S",
-          "file": "08-mohabbat.radvin.kachouei.html"
+          "username": "radvin.kachouei",
+          "password": "123456"
         },
         {
           "name": "رادین کچوئی",
-          "username": "mohabbat.radin.kachouei",
-          "password": "mohabbat1405S",
-          "file": "08-mohabbat.radin.kachouei.html"
+          "username": "radin.kachouei",
+          "password": "123456"
         },
         {
           "name": "سامیار فرجی",
-          "username": "mohabbat.samyar.faraji",
-          "password": "mohabbat1405S",
-          "file": "08-mohabbat.samyar.faraji.html"
+          "username": "samyar.faraji",
+          "password": "123456"
         },
         {
           "name": "شهریار شاه مرادی",
-          "username": "mohabbat.shahriar.shah.moradi",
-          "password": "mohabbat1405S",
-          "file": "08-mohabbat.shahriar.shah.moradi.html"
+          "username": "shahriar.shah.moradi",
+          "password": "123456"
         },
         {
           "name": "علیرضا شجری",
-          "username": "mohabbat.alireza.shajari",
-          "password": "mohabbat1405S",
-          "file": "08-mohabbat.alireza.shajari.html"
+          "username": "alireza.shajari",
+          "password": "123456"
         },
         {
           "name": "کیارش کریمی",
-          "username": "mohabbat.kiarash.karimi",
-          "password": "mohabbat1405S",
-          "file": "08-mohabbat.kiarash.karimi.html"
+          "username": "kiarash.karimi",
+          "password": "123456"
         },
         {
           "name": "مانیار بیرام نژاد",
-          "username": "mohabbat.maniyar.biram.nejad",
-          "password": "mohabbat1405S",
-          "file": "08-mohabbat.maniyar.biram.nejad.html"
+          "username": "maniyar.biram.nejad",
+          "password": "123456"
         },
         {
           "name": "متین دوست پرور",
-          "username": "mohabbat.matin.doust.parvar",
-          "password": "mohabbat1405S",
-          "file": "08-mohabbat.matin.doust.parvar.html"
+          "username": "matin.doust.parvar",
+          "password": "123456"
         },
         {
           "name": "محمد سهیل میرزا زاده",
-          "username": "mohabbat.mohammad.soheil.mirza.zadeh",
-          "password": "mohabbat1405S",
-          "file": "08-mohabbat.mohammad.soheil.mirza.zadeh.html"
+          "username": "mohammad.soheil.mirza.zadeh",
+          "password": "123456"
         },
         {
           "name": "محمد معین میرزائی",
-          "username": "mohabbat.mohammad.moein.mirzaei",
-          "password": "mohabbat1405S",
-          "file": "08-mohabbat.mohammad.moein.mirzaei.html"
+          "username": "mohammad.moein.mirzaei",
+          "password": "123456"
         },
         {
           "name": "محمدرادین زندیه",
-          "username": "mohabbat.mohammadradin.zandieh",
-          "password": "mohabbat1405S",
-          "file": "08-mohabbat.mohammadradin.zandieh.html"
+          "username": "mohammadradin.zandieh",
+          "password": "123456"
         },
         {
           "name": "یونا اصفهانیان",
-          "username": "mohabbat.yona.isfahanian",
-          "password": "mohabbat1405S",
-          "file": "08-mohabbat.yona.isfahanian.html"
+          "username": "yona.isfahanian",
+          "password": "123456"
         }
-      ],
-      "classSlug": "mohabbat",
-      "classFilePrefix": "08-mohabbat"
+      ]
     },
     {
       "code": "10",
-      "folder": "10-abdollahi.nasrollahzadeh-ناهید عبدالهی نصراله‌زاده",
       "classTitle": "دوم شقایق",
       "teacherName": "ناهید عبدالهی نصراله‌زاده",
-      "studentNames": [
-        "آراد نبودی",
-        "آرشام نوروزی",
-        "آریا آقا باقری",
-        "امید غفاری",
-        "امیر علی حلوایی زاده",
-        "پدرام حسنی",
-        "راستین خطیبی",
-        "رهام زندیه",
-        "کارن عابدی زاده",
-        "محمدطاها آل اسحقی",
-        "محمدمعین نادی",
-        "مهیار رضایی",
-        "هومن فرهادلو",
-        "یونا قربان فکر"
-      ],
+      "classSlug": "grade2.shaghayegh",
+      "classFilePrefix": "10-grade2.shaghayegh",
       "students": [
         {
           "name": "آراد نبودی",
-          "username": "grade2.shaghayegh.arad.naboudi",
-          "password": "grade2shaghayegh1405S",
-          "file": "10-grade2.shaghayegh.arad.naboudi.html"
+          "username": "arad.naboudi",
+          "password": "123456"
         },
         {
           "name": "آرشام نوروزی",
-          "username": "grade2.shaghayegh.arsham.norouzi",
-          "password": "grade2shaghayegh1405S",
-          "file": "10-grade2.shaghayegh.arsham.norouzi.html"
+          "username": "arsham.norouzi",
+          "password": "123456"
         },
         {
           "name": "آریا آقا باقری",
-          "username": "grade2.shaghayegh.aria.agha.bagheri",
-          "password": "grade2shaghayegh1405S",
-          "file": "10-grade2.shaghayegh.aria.agha.bagheri.html"
+          "username": "aria.agha.bagheri",
+          "password": "123456"
         },
         {
           "name": "امید غفاری",
-          "username": "grade2.shaghayegh.omid.ghafari",
-          "password": "grade2shaghayegh1405S",
-          "file": "10-grade2.shaghayegh.omid.ghafari.html"
+          "username": "omid.ghafari",
+          "password": "123456"
         },
         {
           "name": "امیر علی حلوایی زاده",
-          "username": "grade2.shaghayegh.amir.ali.halvaei.zadeh",
-          "password": "grade2shaghayegh1405S",
-          "file": "10-grade2.shaghayegh.amir.ali.halvaei.zadeh.html"
+          "username": "amir.ali.halvaei.zadeh",
+          "password": "123456"
         },
         {
           "name": "پدرام حسنی",
-          "username": "grade2.shaghayegh.pedram.hasani",
-          "password": "grade2shaghayegh1405S",
-          "file": "10-grade2.shaghayegh.pedram.hasani.html"
+          "username": "pedram.hasani",
+          "password": "123456"
         },
         {
           "name": "راستین خطیبی",
-          "username": "grade2.shaghayegh.rastin.khatibi",
-          "password": "grade2shaghayegh1405S",
-          "file": "10-grade2.shaghayegh.rastin.khatibi.html"
+          "username": "rastin.khatibi",
+          "password": "123456"
         },
         {
           "name": "رهام زندیه",
-          "username": "grade2.shaghayegh.roham.zandieh",
-          "password": "grade2shaghayegh1405S",
-          "file": "10-grade2.shaghayegh.roham.zandieh.html"
+          "username": "roham.zandieh",
+          "password": "123456"
         },
         {
           "name": "کارن عابدی زاده",
-          "username": "grade2.shaghayegh.karen.abedi.zadeh",
-          "password": "grade2shaghayegh1405S",
-          "file": "10-grade2.shaghayegh.karen.abedi.zadeh.html"
+          "username": "karen.abedi.zadeh",
+          "password": "123456"
         },
         {
           "name": "محمدطاها آل اسحقی",
-          "username": "grade2.shaghayegh.mohammadtaha.al.eshaghi",
-          "password": "grade2shaghayegh1405S",
-          "file": "10-grade2.shaghayegh.mohammadtaha.al.eshaghi.html"
+          "username": "mohammadtaha.al.eshaghi",
+          "password": "123456"
         },
         {
           "name": "محمدمعین نادی",
-          "username": "grade2.shaghayegh.mohammadmoein.nadi",
-          "password": "grade2shaghayegh1405S",
-          "file": "10-grade2.shaghayegh.mohammadmoein.nadi.html"
+          "username": "mohammadmoein.nadi",
+          "password": "123456"
         },
         {
           "name": "مهیار رضایی",
-          "username": "grade2.shaghayegh.mahyar.rezaei",
-          "password": "grade2shaghayegh1405S",
-          "file": "10-grade2.shaghayegh.mahyar.rezaei.html"
+          "username": "mahyar.rezaei",
+          "password": "123456"
         },
         {
           "name": "هومن فرهادلو",
-          "username": "grade2.shaghayegh.houman.farhadloo",
-          "password": "grade2shaghayegh1405S",
-          "file": "10-grade2.shaghayegh.houman.farhadloo.html"
+          "username": "houman.farhadloo",
+          "password": "123456"
         },
         {
           "name": "یونا قربان فکر",
-          "username": "grade2.shaghayegh.yona.ghorban.fekr",
-          "password": "grade2shaghayegh1405S",
-          "file": "10-grade2.shaghayegh.yona.ghorban.fekr.html"
+          "username": "yona.ghorban.fekr",
+          "password": "123456"
         }
-      ],
-      "classSlug": "grade2.shaghayegh",
-      "classFilePrefix": "10-grade2.shaghayegh"
+      ]
     },
     {
       "code": "11",
-      "folder": "11-hasani-خانم حسنی",
       "classTitle": "شقایق",
       "teacherName": "خانم حسنی",
-      "studentNames": [
-        "بنیامین رحمتی",
-        "دانیال سلیمیان",
-        "مهرداد محمدی",
-        "نیکداد رضاقلی بیگی"
-      ],
+      "classSlug": "shaghayegh",
+      "classFilePrefix": "11-shaghayegh",
       "students": [
         {
           "name": "بنیامین رحمتی",
-          "username": "shaghayegh.binyamin.rahmati",
-          "password": "shaghayegh1405S",
-          "file": "11-shaghayegh.binyamin.rahmati.html"
+          "username": "binyamin.rahmati",
+          "password": "123456"
         },
         {
           "name": "دانیال سلیمیان",
-          "username": "shaghayegh.danial.salimian",
-          "password": "shaghayegh1405S",
-          "file": "11-shaghayegh.danial.salimian.html"
+          "username": "danial.salimian",
+          "password": "123456"
         },
         {
           "name": "مهرداد محمدی",
-          "username": "shaghayegh.mehrdad.mohammadi",
-          "password": "shaghayegh1405S",
-          "file": "11-shaghayegh.mehrdad.mohammadi.html"
+          "username": "mehrdad.mohammadi",
+          "password": "123456"
         },
         {
           "name": "نیکداد رضاقلی بیگی",
-          "username": "shaghayegh.nikdad.rezagholi.beigi",
-          "password": "shaghayegh1405S",
-          "file": "11-shaghayegh.nikdad.rezagholi.beigi.html"
+          "username": "nikdad.rezagholi.beigi",
+          "password": "123456"
         }
-      ],
-      "classSlug": "shaghayegh",
-      "classFilePrefix": "11-shaghayegh"
+      ]
     }
   ]
 }
