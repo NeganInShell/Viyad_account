@@ -203,7 +203,26 @@ footer .lbl{color:var(--muted); font-family:var(--sans); letter-spacing:0}
 
 /* ── موبایل ──────────────────────────────────────────── */
 @media(max-width:680px){
-  .wrap{padding:16px 12px}
+  .wrap{padding:16px 12px;max-width:100%}
+  .stats{grid-template-columns:repeat(3,minmax(0,1fr));max-width:100%}
+  .stat{min-width:0;padding:9px 8px}
+  .stat b{font-size:16px}
+  .cards{grid-template-columns:minmax(0,1fr)}
+  .ccard{min-width:0}
+  .hd .mt{gap:6px}
+  .chip{max-width:100%;overflow-wrap:anywhere}
+  .cell .v{overflow-wrap:anywhere;word-break:break-all}
+  .topbar{gap:10px}
+  .doc-chip{max-width:100%;flex-wrap:wrap}
+  .stamp{gap:12px}
+  .stamp .sign{min-width:0;flex:1 1 160px}
+  .seal{flex:0 0 auto}
+  .panel{padding:14px}
+  .tip,.warnbox{overflow-wrap:anywhere}
+  body{overflow-x:hidden}
+  .search input{font-size:16px} /* prevent iOS zoom */
+  .search{flex:1 1 100%}
+  .tools .btn{flex:1 1 100%}
   .hd{padding:19px 17px}
   .hd h1{font-size:19px}
   table,thead,tbody,tr,td{display:block}

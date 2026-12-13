@@ -7,8 +7,6 @@
       "folder": "01-paknejad-بهاره پاک‌نژاد",
       "classTitle": "شجاعت",
       "teacherName": "بهاره پاک‌نژاد",
-      "teacherUsername": "paknejad.shojaat.teacher",
-      "teacherPassword": "shojaat1405T",
       "studentNames": [
         "آراد فکوری",
         "آریا فیروز مختار",
@@ -182,7 +180,6 @@
         }
       ],
       "classSlug": "shojaat",
-      "studentPassword": "shojaat1405S",
       "classFilePrefix": "01-shojaat"
     },
     {
@@ -190,8 +187,6 @@
       "folder": "02-esmaeili-حسین اسماعیلی",
       "classTitle": "ششم اخلاص",
       "teacherName": "حسین اسماعیلی",
-      "teacherUsername": "esmaeili.grade6.ekhlas.teacher",
-      "teacherPassword": "grade6ekhlas1405T",
       "studentNames": [
         "آرش فروغی مجد",
         "ارسلان بهمنی",
@@ -316,7 +311,6 @@
         }
       ],
       "classSlug": "grade6.ekhlas",
-      "studentPassword": "grade6ekhlas1405S",
       "classFilePrefix": "02-grade6.ekhlas"
     },
     {
@@ -324,8 +318,6 @@
       "folder": "03-jafarian-زهرا جعفریان",
       "classTitle": "پنجم سخاوت",
       "teacherName": "زهرا جعفریان",
-      "teacherUsername": "jafarian.grade5.sekhavat.teacher",
-      "teacherPassword": "grade5sekhavat1405T",
       "studentNames": [
         "اشکان بهره مند",
         "امیدرضا امیری",
@@ -499,7 +491,6 @@
         }
       ],
       "classSlug": "grade5.sekhavat",
-      "studentPassword": "grade5sekhavat1405S",
       "classFilePrefix": "03-grade5.sekhavat"
     },
     {
@@ -507,8 +498,6 @@
       "folder": "04-shokrollahi-زهرا شکرالهی",
       "classTitle": "ششم ایمان",
       "teacherName": "زهرا شکرالهی",
-      "teacherUsername": "shokrollahi.grade6.iman.teacher",
-      "teacherPassword": "grade6iman1405T",
       "studentNames": [
         "امیرحسین حسن زاده",
         "باراد شفیعی",
@@ -619,7 +608,6 @@
         }
       ],
       "classSlug": "grade6.iman",
-      "studentPassword": "grade6iman1405S",
       "classFilePrefix": "04-grade6.iman"
     },
     {
@@ -627,8 +615,6 @@
       "folder": "05-hosseinzadeh.yazdi-سمیرا حسین‌زاده یزدی",
       "classTitle": "چهارم عدالت",
       "teacherName": "سمیرا حسین‌زاده یزدی",
-      "teacherUsername": "hosseinzadeh.yazdi.grade4.edalat.teacher",
-      "teacherPassword": "grade4edalat1405T",
       "studentNames": [
         "آراز محمدی",
         "اردلان سراجی",
@@ -781,7 +767,6 @@
         }
       ],
       "classSlug": "grade4.edalat",
-      "studentPassword": "grade4edalat1405S",
       "classFilePrefix": "05-grade4.edalat"
     },
     {
@@ -789,8 +774,6 @@
       "folder": "06-moeini-فرزانه معینی‌خواه",
       "classTitle": "کوشش",
       "teacherName": "فرزانه معینی‌خواه",
-      "teacherUsername": "moeini.kooshesh.teacher",
-      "teacherPassword": "kooshesh1405T",
       "studentNames": [
         "آراد پاک نژاد",
         "آرتین بیجندی",
@@ -943,7 +926,6 @@
         }
       ],
       "classSlug": "kooshesh",
-      "studentPassword": "kooshesh1405S",
       "classFilePrefix": "06-kooshesh"
     },
     {
@@ -951,8 +933,6 @@
       "folder": "07-bahadori-فهیمه بهادری",
       "classTitle": "پویش",
       "teacherName": "فهیمه بهادری",
-      "teacherUsername": "bahadori.pooyesh.teacher",
-      "teacherPassword": "pooyesh1405T",
       "studentNames": [
         "آراد بزرگواری",
         "ارشیا آبکار",
@@ -1028,7 +1008,6 @@
         }
       ],
       "classSlug": "pooyesh",
-      "studentPassword": "pooyesh1405S",
       "classFilePrefix": "07-pooyesh"
     },
     {
@@ -1036,8 +1015,6 @@
       "folder": "08-mohtraram-محترم",
       "classTitle": "محبت",
       "teacherName": "محترم",
-      "teacherUsername": "mohtraram.mohabbat.teacher",
-      "teacherPassword": "mohabbat1405T",
       "studentNames": [
         "آراد غلامزاده",
         "آراد فراهانی",
@@ -1176,7 +1153,6 @@
         }
       ],
       "classSlug": "mohabbat",
-      "studentPassword": "mohabbat1405S",
       "classFilePrefix": "08-mohabbat"
     },
     {
@@ -1184,8 +1160,6 @@
       "folder": "10-abdollahi.nasrollahzadeh-ناهید عبدالهی نصراله‌زاده",
       "classTitle": "دوم شقایق",
       "teacherName": "ناهید عبدالهی نصراله‌زاده",
-      "teacherUsername": "abdollahi.nasrollahzadeh.grade2.shaghayegh.teacher",
-      "teacherPassword": "grade2shaghayegh1405T",
       "studentNames": [
         "آراد نبودی",
         "آرشام نوروزی",
@@ -1289,7 +1263,6 @@
         }
       ],
       "classSlug": "grade2.shaghayegh",
-      "studentPassword": "grade2shaghayegh1405S",
       "classFilePrefix": "10-grade2.shaghayegh"
     },
     {
@@ -1297,8 +1270,6 @@
       "folder": "11-hasani-خانم حسنی",
       "classTitle": "شقایق",
       "teacherName": "خانم حسنی",
-      "teacherUsername": "hasani.shaghayegh.teacher",
-      "teacherPassword": "shaghayegh1405T",
       "studentNames": [
         "بنیامین رحمتی",
         "دانیال سلیمیان",
@@ -1332,7 +1303,6 @@
         }
       ],
       "classSlug": "shaghayegh",
-      "studentPassword": "shaghayegh1405S",
       "classFilePrefix": "11-shaghayegh"
     }
   ]

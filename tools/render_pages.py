@@ -5,6 +5,7 @@ import json
 import os
 
 OUT = "/home/negan/Viyad_account"
+PRIVATE = "/home/negan/Viyad_account_private"
 SCHOOL = "مدرسه فجر دانش"
 BRAND = "VIYAD"
 SITE = "viyad.ir"
@@ -282,7 +283,26 @@ footer .lbl{color:var(--muted); font-family:var(--sans); letter-spacing:0}
 
 /* ── موبایل ──────────────────────────────────────────── */
 @media(max-width:680px){
-  .wrap{padding:16px 12px}
+  .wrap{padding:16px 12px;max-width:100%}
+  .stats{grid-template-columns:repeat(3,minmax(0,1fr));max-width:100%}
+  .stat{min-width:0;padding:9px 8px}
+  .stat b{font-size:16px}
+  .cards{grid-template-columns:minmax(0,1fr)}
+  .ccard{min-width:0}
+  .hd .mt{gap:6px}
+  .chip{max-width:100%;overflow-wrap:anywhere}
+  .cell .v{overflow-wrap:anywhere;word-break:break-all}
+  .topbar{gap:10px}
+  .doc-chip{max-width:100%;flex-wrap:wrap}
+  .stamp{gap:12px}
+  .stamp .sign{min-width:0;flex:1 1 160px}
+  .seal{flex:0 0 auto}
+  .panel{padding:14px}
+  .tip,.warnbox{overflow-wrap:anywhere}
+  body{overflow-x:hidden}
+  .search input{font-size:16px} /* prevent iOS zoom */
+  .search{flex:1 1 100%}
+  .tools .btn{flex:1 1 100%}
   .hd{padding:19px 17px}
   .hd h1{font-size:19px}
   table,thead,tbody,tr,td{display:block}
@@ -569,16 +589,16 @@ def index_page(classes):
     total = sum(len(c["students"]) for c in classes)
     cards = []
     for c in classes:
-        search_key = f"{c['classTitle']} {c['teacherName']} {c['teacherUsername']} {c['code']}".lower()
+        search_key = f"{c['classTitle']} {c['teacherName']} {c['code']} {c.get('classSlug','')}".lower()
         cards.append(f"""
       <article class="ccard" data-s="{esc(search_key)}">
         <div class="ccard-top"><span class="ccode">{esc(c['code'])}</span><span class="cdoc">VYD-{JY}-{esc(c['code'])}</span></div>
         <h3>{esc(c['classTitle'])}</h3>
         <p>{esc(c['teacherName'])} · {len(c['students'])} دانش‌آموز</p>
         <div class="clinks">
-          <a class="lnk t" href="{esc(c['teacherFile'])}">🔑 اعتبارنامهٔ معلم</a>
-          <a class="lnk s" href="{esc(c['studentsFile'])}">🎒 اعتبارنامهٔ دانش‌آموزان</a>
+          <a class="lnk s" href="{esc(c['studentsFile'])}">🎒 نام کاربری و رمز دانش‌آموزان و اولیا</a>
         </div>
+        <p style="margin-top:8px;font-size:11px;color:var(--dim)">اعتبارنامهٔ معلم در این سایت منتشر نشده است.</p>
       </article>""")
 
     extra = """
@@ -613,16 +633,16 @@ def index_page(classes):
     body = f"""
   <header class="hero">
     <div class="kicker">VIYAD · OFFICIAL CREDENTIAL REGISTRY</div>
-    <h1>دفترچهٔ اعتبارنامه‌های <em>کلاس‌ها</em></h1>
-    <p class="sub">هر کلاس سند جدا دارد: یکی مخصوص معلم و یکی برای دانش‌آموزان، و برای هر دانش‌آموز یک کارت جدا. نام معلم هر کلاس روی کارت نوشته شده تا سریع پیدا شود. اسناد با مهر و امضای رسمی ویاد صادر شده‌اند.</p>
+    <h1>اعتبارنامهٔ <em>دانش‌آموزان و اولیا</em></h1>
+    <p class="sub">در این سایت فقط نام کاربری و رمز دانش‌آموزان و اولیاست. نام کاربری و رمز معلم‌ها در این سایت نیست. برای هر دانش‌آموز یک کارت جدا هم هست. نام معلم هر کلاس روی کارت نوشته شده تا سریع پیدا شود.</p>
     <div class="stats">
       <div class="stat"><b>{len(classes)}</b><span>کلاس</span></div>
       <div class="stat"><b>{total}</b><span>دانش‌آموز</span></div>
-      <div class="stat"><b>{len(classes) * 2}</b><span>سند صادرشده</span></div>
+      <div class="stat"><b>{total}</b><span>کارت دانش‌آموز</span></div>
     </div>
   </header>
-  <div class="tip warn">🔐 اعتبارنامهٔ معلم و دانش‌آموزان کاملاً جداست؛ فایل معلم را توزیع نکنید. نام کاربری و رمز هر کلاس بر اساس نام همان کلاس ساخته شده است.</div>
-  <div class="warnbox" role="note">🔐 <b>برای امنیت بیشتر:</b> همهٔ معلم‌ها و دانش‌آموزها پس از اولین ورود، از قسمت <b>تنظیمات</b> رمز عبور خود را تغییر دهند.</div>
+  <div class="tip warn">🔐 در این سایت فقط نام کاربری و رمز دانش‌آموزان و اولیاست؛ نام کاربری و رمز معلم‌ها منتشر نشده است. نام کاربری و رمز هر کلاس بر اساس نام همان کلاس ساخته شده است.</div>
+  <div class="warnbox" role="note">🔐 <b>برای امنیت بیشتر:</b> هر دانش‌آموز پس از اولین ورود، از قسمت <b>تنظیمات</b> رمز عبور خود را تغییر دهد.</div>
   <div class="tools">
     <div class="search"><span class="ic">⌕</span>
       <input id="q" type="search" placeholder="جست‌وجو: نام معلم، نام کلاس یا کد کلاس… (مثلاً شجاعت یا پاک‌نژاد)" autocomplete="off"></div>
@@ -632,13 +652,16 @@ def index_page(classes):
   </div>
 """
     # ایندکس پروتکل معلم ندارد؛ مهر کوچک برای حس رسمی
-    html_out = shell("دفترچهٔ اعتبارنامه‌ها — ویاد", body, f"VYD-{JY}-IDX", "page-index")
+    html_out = shell("اعتبارنامهٔ دانش‌آموزان و اولیا — ویاد", body, f"VYD-{JY}-IDX", "page-index")
     html_out = html_out.replace("<style>", f"<style>{extra}", 1)
     return html_out
 
 
 def main():
-    data = json.load(open(os.path.join(OUT, "seed-data.json"), encoding="utf-8"))
+    seed_path = os.path.join(PRIVATE, "seed-data.json")
+    if not os.path.exists(seed_path):
+        seed_path = os.path.join(OUT, "seed-data.json")
+    data = json.load(open(seed_path, encoding="utf-8"))
     classes = data["classes"]
     for c in classes:
         slug = c.get("classSlug") or c["code"]
@@ -646,8 +669,13 @@ def main():
         c["studentsFile"] = f"{c['code']}-{slug}-students.html"
         for s in c["students"]:
             s["file"] = f"{c['code']}-{s['username']}.html"
-        with open(os.path.join(OUT, c["teacherFile"]), "w", encoding="utf-8") as fh:
+        os.makedirs(PRIVATE, exist_ok=True)
+        with open(os.path.join(PRIVATE, c["teacherFile"]), "w", encoding="utf-8") as fh:
             fh.write(teacher_page(c))
+        # فایل معلم نباید در سایت منتشرشده باشد
+        _old = os.path.join(OUT, c["teacherFile"])
+        if os.path.exists(_old):
+            os.remove(_old)
         with open(os.path.join(OUT, c["studentsFile"]), "w", encoding="utf-8") as fh:
             fh.write(students_page(c))
         sdir = os.path.join(OUT, "students")
