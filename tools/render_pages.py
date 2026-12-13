@@ -437,7 +437,7 @@ def shell(title, body, serial, cls=""):
   <div class="topbar">
     <a class="brand" href="index.html" aria-label="ویاد">
       {LOGO_MARK}
-      <span class="wordmark"><b>VIYAD</b><span>CLASS CREDENTIALS</span></span>
+      <span class="wordmark"><b>VIYAD</b><span>USERNAME & PASSWORD</span></span>
     </a>
     <span class="doc-chip"><i></i> سند تأییدشده · {esc(serial)}</span>
   </div>
@@ -471,7 +471,7 @@ def teacher_page(c):
     body = f"""
   <header class="hd">
     <div class="kicker">TEACHER ACCESS · دسترسی معلم</div>
-    <h1>اعتبارنامهٔ کلاس <em>{esc(c['classTitle'])}</em></h1>
+    <h1>نام کاربری و رمز عبور کلاس <em>{esc(c['classTitle'])}</em></h1>
     <div class="mt">
       <span class="chip">👩‍🏫 {esc(c['teacherName'])}</span>
       <span class="chip"><span class="dot"></span> <b>{len(c['students'])}</b> دانش‌آموز</span>
@@ -479,7 +479,7 @@ def teacher_page(c):
     </div>
   </header>
 
-  <div class="tip warn">🔒 این سند فقط برای معلم است. اعتبارنامهٔ دانش‌آموزان در فایل
+  <div class="tip warn">🔒 این سند فقط برای معلم است. نام کاربری و رمز دانش‌آموزان در فایل
     <b>{esc(c['studentsFile'])}</b> جدا شده است؛ همان را به کلاس بدهید و این فایل را نگه دارید.</div>
 
   <section class="panel">
@@ -526,7 +526,7 @@ def students_page(c):
     body = f"""
   <header class="hd st">
     <div class="kicker">STUDENT ACCESS · دسترسی دانش‌آموزان</div>
-    <h1>اعتبارنامهٔ کلاس <em>{esc(c['classTitle'])}</em></h1>
+    <h1>نام کاربری و رمز عبور کلاس <em>{esc(c['classTitle'])}</em></h1>
     <div class="mt">
       <span class="chip">👩‍🏫 معلم: {esc(c['teacherName'])}</span>
       <span class="chip"><span class="dot"></span> <b>{len(c['students'])}</b> دانش‌آموز</span>
@@ -540,7 +540,7 @@ def students_page(c):
   <div class="tools">
     <div class="search"><span class="ic">⌕</span>
       <input id="q" type="search" placeholder="جست‌وجوی نام یا نام کاربری…" autocomplete="off"></div>
-    <button class="btn" data-copy="{esc(chr(10).join(lines))}" data-label="اعتبارنامهٔ همهٔ دانش‌آموزان کپی شد">📋 کپی همه</button>
+    <button class="btn" data-copy="{esc(chr(10).join(lines))}" data-label="نام کاربری و رمز همهٔ دانش‌آموزان کپی شد">📋 کپی همه</button>
   </div>
 
   <table>
@@ -632,8 +632,8 @@ def index_page(classes):
 """
     body = f"""
   <header class="hero">
-    <div class="kicker">VIYAD · OFFICIAL CREDENTIAL REGISTRY</div>
-    <h1>اعتبارنامهٔ <em>دانش‌آموزان و اولیا</em></h1>
+    <div class="kicker">VIYAD · USERNAME & PASSWORD</div>
+    <h1>نام کاربری و رمز عبور <em>دانش‌آموزان و اولیا</em></h1>
     <div class="stats">
       <div class="stat"><b>{len(classes)}</b><span>کلاس</span></div>
       <div class="stat"><b>{total}</b><span>دانش‌آموز</span></div>
@@ -650,7 +650,7 @@ def index_page(classes):
   </div>
 """
     # ایندکس پروتکل معلم ندارد؛ مهر کوچک برای حس رسمی
-    html_out = shell("اعتبارنامهٔ دانش‌آموزان و اولیا — ویاد", body, f"VYD-{JY}-IDX", "page-index")
+    html_out = shell("نام کاربری و رمز عبور دانش‌آموزان و اولیا — ویاد", body, f"VYD-{JY}-IDX", "page-index")
     html_out = html_out.replace("<style>", f"<style>{extra}", 1)
     return html_out
 
